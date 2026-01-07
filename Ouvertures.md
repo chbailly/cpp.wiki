@@ -8,11 +8,13 @@ graph TD
     e5
     Nf3
     Nf3_[Nf3]
+    Nf3__[Nf3<br/>Réti]
     Nc6
     Bc4
     Bc5[Bc5<br/>Italienne]
     Bb5
     a6[a6<br/>Espagnole]
+    c4__[c4<br>Anglaise]
     d4_[d4]
     d4__[d4]
     d4___[d4]
@@ -32,6 +34,9 @@ graph TD
     Nf6__[Nf6]
     c4_[c4]
     g6_[g6]
+    Bb4[Bb4<br/>Indienne Nimzo]
+    Nc3___[Nc3]
+    e6_[e6]
 
     Start --> e4
     Start --> d4____
@@ -79,7 +84,13 @@ graph TD
     g6_ --> Nc3__
     Nc3__ --> Bg7
     
+    c4_ --> e6_
+    e6_ --> Nc3___
+    Nc3___ --> Bb4
+
+    Start --> c4__
+    Start --> Nf3__
 
 classDef black fill:#000000,color:#ffffff,stroke:#ffffff,stroke-width:1px;
-class e5,c5,Bg7,d5__,c6_,d6,d6_,Nf6_,Nf6__,g6,g6_,e6,d5,d5_,c6,cxd4,Nf6,a6_,Nc6,Bc5,a6 black;
+class e5,c5,Bg7,d5__,c6_,d6,d6_,Nf6_,Nf6__,g6,g6_,e6,e6_,d5,d5_,c6,cxd4,Nf6,a6_,Nc6,Bc5,a6,Bb4 black;
 ```
