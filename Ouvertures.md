@@ -24,8 +24,14 @@ graph TD
     d6_[d6]
     Nf6_[Nf6]
     Nc3_[Nc3]
+    Nc3__[Nc3]
     g6[g6<br/>Pirc]
     c4[c4<br/>Gambit Dame]
+    c6_[c6<br/>Slave]
+    Bg7[Bg7<br/>Indienne du roi]
+    Nf6__[Nf6]
+    c4_[c4]
+    g6_[g6]
 
     Start --> e4
     Start --> d4____
@@ -64,8 +70,16 @@ graph TD
 
     d4____ --> d5__
     d5__ --> c4
+
+    c4 --> c6_
+
+    d4____ --> Nf6__
+    Nf6__ --> c4_
+    c4_ --> g6_
+    g6_ --> Nc3__
+    Nc3__ --> Bg7
     
 
 classDef black fill:#000000,color:#ffffff,stroke:#ffffff,stroke-width:1px;
-class e5,c5,d5__,d6,d6_,Nf6_,g6,e6,d5,d5_,c6,cxd4,Nf6,a6_,Nc6,Bc5,a6 black;
+class e5,c5,Bg7,d5__,c6_,d6,d6_,Nf6_,Nf6__,g6,g6_,e6,d5,d5_,c6,cxd4,Nf6,a6_,Nc6,Bc5,a6 black;
 ```
